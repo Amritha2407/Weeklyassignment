@@ -1,11 +1,8 @@
 public class problem1 {
     public static void main(String[] args) {
-        int maths = 94 ;
-        int physics = 95;
-        int chem = 96;
+        double km = 10.8 ;
+        double miles = km*1.6;
         
-        double avg = (maths+physics+chem)/3;
-        
-        System.out.println("Sam's Average mark in PCM is:" + avg);
+        System.out.println("The distance " + km+"km in miles is:"+miles+"miles");
     }
 }
