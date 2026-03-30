@@ -4,7 +4,7 @@ public class problem1 {
         int physics = 95;
         int chem = 96;
         
-        int avg = (maths+physics+chem)/3;
+        double avg = (maths+physics+chem)/3;
         
         System.out.println("Sam's Average mark in PCM is:" + avg);
     }
