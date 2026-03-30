@@ -1,8 +1,11 @@
 public class problem1 {
     public static void main(String[] args) {
-        double km = 10.8 ;
-        double miles = km*1.6;
+        double cp = 129 ;
+        double sp = 191;
+        double profit=sp-cp;
+        double profit_percentage = (profit/cp) * 100;
         
-        System.out.println("The distance " + km+"km in miles is:"+miles+"miles");
+        System.out.println("The cost price is INR"+cp+"and selling price is INR"+sp+"\n Profit is INR"+profit+"and the profit percentage is INR"+profit_percentage);
+
     }
 }
